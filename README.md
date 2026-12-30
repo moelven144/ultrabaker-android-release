@@ -2,7 +2,7 @@
 
 Direct download of the Ultra Baker Android app: a sourdough baker's percentage calculator with a bake-day timer, in Norwegian and English.
 
-**Download:** [ultra-baker-free.apk](https://github.com/moelven144/ultrabaker-android-release/releases/latest/download/ultra-baker-free.apk), the latest release, version 1.4.0, about 20 MB.
+**Download:** [ultra-baker-free.apk](https://github.com/moelven144/ultrabaker-android-release/releases/latest/download/ultra-baker-free.apk), the latest release, version 1.5.0, about 13 MB.
 
 ## Install
 
